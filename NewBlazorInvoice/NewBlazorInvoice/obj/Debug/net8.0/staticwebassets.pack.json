@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\VIS\\NewBlazorInvoice\\NewBlazorInvoice\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewBlazorInvoice.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NewBlazorInvoice.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\VIS\\NewBlazorInvoice\\NewBlazorInvoice\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\VIS\\NewBlazorInvoice\\NewBlazorInvoice\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\VIS\\NewBlazorInvoice\\NewBlazorInvoice\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\VIS\\NewBlazorInvoice\\NewBlazorInvoice\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NewBlazorInvoice.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NewBlazorInvoice.props",
+      "PackagePath": "build\\NewBlazorInvoice.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NewBlazorInvoice.props",
+      "PackagePath": "buildMultiTargeting\\NewBlazorInvoice.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NewBlazorInvoice.props",
+      "PackagePath": "buildTransitive\\NewBlazorInvoice.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

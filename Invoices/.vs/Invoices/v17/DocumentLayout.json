@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Invoices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\data\\tekitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\data\\tekitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\data\\invoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\data\\invoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|d:\\vis\\invoices\\invoices\\migrations\\20250506172442_tiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BFE38F4-CAA6-47CC-913F-3FE5B68459C6}|Invoices\\Invoices.csproj|solutionrelative:invoices\\migrations\\20250506172442_tiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250506172442_Tiket.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Migrations\\20250506172442_Tiket.cs",
+              "RelativeDocumentMoniker": "Invoices\\Migrations\\20250506172442_Tiket.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Migrations\\20250506172442_Tiket.cs",
+              "RelativeToolTip": "Invoices\\Migrations\\20250506172442_Tiket.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwCoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T17:24:42.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TekitDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Data\\TekitDbContext.cs",
+              "RelativeDocumentMoniker": "Invoices\\Data\\TekitDbContext.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Data\\TekitDbContext.cs",
+              "RelativeToolTip": "Invoices\\Data\\TekitDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:18:45.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Invoices\\Models\\Equipment.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Models\\Equipment.cs",
+              "RelativeToolTip": "Invoices\\Models\\Equipment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAswBIAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:14:45.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvoiceDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Data\\InvoiceDbContext.cs",
+              "RelativeDocumentMoniker": "Invoices\\Data\\InvoiceDbContext.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Data\\InvoiceDbContext.cs",
+              "RelativeToolTip": "Invoices\\Data\\InvoiceDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T14:19:28.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\appsettings.json",
+              "RelativeDocumentMoniker": "Invoices\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\appsettings.json",
+              "RelativeToolTip": "Invoices\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-04T13:12:35.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Invoices\\Models\\Customer.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Models\\Customer.cs",
+              "RelativeToolTip": "Invoices\\Models\\Customer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T13:12:23.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Invoices\\Invoices\\Program.cs",
+              "RelativeDocumentMoniker": "Invoices\\Program.cs",
+              "ToolTip": "D:\\VIS\\Invoices\\Invoices\\Program.cs",
+              "RelativeToolTip": "Invoices\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAUwB4AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T13:11:45.734Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

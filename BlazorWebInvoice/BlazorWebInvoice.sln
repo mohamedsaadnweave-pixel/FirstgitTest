@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorWebInvoice", "BlazorWebInvoice\BlazorWebInvoice.csproj", "{3A2E395C-45C0-4D50-9F3C-8712A25EF5DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A2E395C-45C0-4D50-9F3C-8712A25EF5DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A2E395C-45C0-4D50-9F3C-8712A25EF5DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A2E395C-45C0-4D50-9F3C-8712A25EF5DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A2E395C-45C0-4D50-9F3C-8712A25EF5DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {426A65A6-AD63-4CE7-A6C2-A483B87A9C0B}
+	EndGlobalSection
+EndGlobal

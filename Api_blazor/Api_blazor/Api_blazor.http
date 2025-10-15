@@ -1,0 +1,6 @@
+@Api_blazor_HostAddress = http://localhost:5048
+
+GET {{Api_blazor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

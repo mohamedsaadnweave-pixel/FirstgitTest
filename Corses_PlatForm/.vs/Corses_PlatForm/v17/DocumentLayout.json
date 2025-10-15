@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Corses_PlatForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88E109E0-3AE9-4CFE-BF75-2D840685F776}|Corses_PlatForm\\Corses_PlatForm.csproj|d:\\vis\\corses_platform\\corses_platform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88E109E0-3AE9-4CFE-BF75-2D840685F776}|Corses_PlatForm\\Corses_PlatForm.csproj|solutionrelative:corses_platform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88E109E0-3AE9-4CFE-BF75-2D840685F776}|Corses_PlatForm\\Corses_PlatForm.csproj|d:\\vis\\corses_platform\\corses_platform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88E109E0-3AE9-4CFE-BF75-2D840685F776}|Corses_PlatForm\\Corses_PlatForm.csproj|solutionrelative:corses_platform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Corses_PlatForm\\Corses_PlatForm\\Program.cs",
+              "RelativeDocumentMoniker": "Corses_PlatForm\\Program.cs",
+              "ToolTip": "D:\\VIS\\Corses_PlatForm\\Corses_PlatForm\\Program.cs",
+              "RelativeToolTip": "Corses_PlatForm\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAQAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T17:24:35.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Corses_PlatForm\\Corses_PlatForm\\appsettings.json",
+              "RelativeDocumentMoniker": "Corses_PlatForm\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Corses_PlatForm\\Corses_PlatForm\\appsettings.json",
+              "RelativeToolTip": "Corses_PlatForm\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAACmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-07T17:20:02.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

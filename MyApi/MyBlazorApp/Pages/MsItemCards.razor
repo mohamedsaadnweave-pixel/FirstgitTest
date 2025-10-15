@@ -1,0 +1,33 @@
+﻿@page "/msitemcards"
+@inject MsItemCardService MsItemCardService
+
+<h3>MsItemCards</h3>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in msItemCards)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Description</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private MsItemCard[] msItemCards;
+
+    protected override async Task OnInitializedAsync()
+    {
+        msItemCards = await MsItemCardService.GetMsItemCards();
+    }
+}

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Postgres_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|d:\\vis\\postgres_api\\postgres_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|solutionrelative:postgres_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|d:\\vis\\postgres_api\\postgres_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|solutionrelative:postgres_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|d:\\vis\\postgres_api\\postgres_api\\data\\appdbcotext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|solutionrelative:postgres_api\\data\\appdbcotext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|d:\\vis\\postgres_api\\postgres_api\\models\\csharpcornerarticale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5F7AE66-151C-421E-B68B-8EBFBD27C33A}|Postgres_API\\Postgres_API.csproj|solutionrelative:postgres_api\\models\\csharpcornerarticale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Postgres_API\\Postgres_API\\Program.cs",
+              "RelativeDocumentMoniker": "Postgres_API\\Program.cs",
+              "ToolTip": "D:\\VIS\\Postgres_API\\Postgres_API\\Program.cs",
+              "RelativeToolTip": "Postgres_API\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T18:14:06.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Postgres_API\\Postgres_API\\appsettings.json",
+              "RelativeDocumentMoniker": "Postgres_API\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Postgres_API\\Postgres_API\\appsettings.json",
+              "RelativeToolTip": "Postgres_API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-12T20:16:05.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbCotext.cs",
+              "DocumentMoniker": "D:\\VIS\\Postgres_API\\Postgres_API\\Data\\AppDbCotext.cs",
+              "RelativeDocumentMoniker": "Postgres_API\\Data\\AppDbCotext.cs",
+              "ToolTip": "D:\\VIS\\Postgres_API\\Postgres_API\\Data\\AppDbCotext.cs",
+              "RelativeToolTip": "Postgres_API\\Data\\AppDbCotext.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAoAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T20:13:04.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CSharpCornerArticale.cs",
+              "DocumentMoniker": "D:\\VIS\\Postgres_API\\Postgres_API\\Models\\CSharpCornerArticale.cs",
+              "RelativeDocumentMoniker": "Postgres_API\\Models\\CSharpCornerArticale.cs",
+              "ToolTip": "D:\\VIS\\Postgres_API\\Postgres_API\\Models\\CSharpCornerArticale.cs",
+              "RelativeToolTip": "Postgres_API\\Models\\CSharpCornerArticale.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T20:04:36.506Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

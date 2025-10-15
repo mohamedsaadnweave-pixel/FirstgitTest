@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Stock\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\controllers\\msitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\controllers\\msitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\data\\elsaderp42024context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\data\\elsaderp42024context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\models\\msitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\models\\msitemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|d:\\vis\\stock\\stock\\controllers\\mscustomercategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D38BAD-DAEA-4365-95FA-6239AED34E3E}|Stock\\Stock.csproj|solutionrelative:stock\\controllers\\mscustomercategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MsItemCard.cs",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\Models\\MsItemCard.cs",
+              "RelativeDocumentMoniker": "Stock\\Models\\MsItemCard.cs",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\Models\\MsItemCard.cs",
+              "RelativeToolTip": "Stock\\Models\\MsItemCard.cs",
+              "ViewState": "AQIAADMBAAAAAAAAAAA2wEcBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T17:01:37.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MsItemCard.cs",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\Controllers\\MsItemCard.cs",
+              "RelativeDocumentMoniker": "Stock\\Controllers\\MsItemCard.cs",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\Controllers\\MsItemCard.cs",
+              "RelativeToolTip": "Stock\\Controllers\\MsItemCard.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T17:02:30.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MsCustomerCategoriesController.cs",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\Controllers\\MsCustomerCategoriesController.cs",
+              "RelativeDocumentMoniker": "Stock\\Controllers\\MsCustomerCategoriesController.cs",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\Controllers\\MsCustomerCategoriesController.cs",
+              "RelativeToolTip": "Stock\\Controllers\\MsCustomerCategoriesController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABcAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T16:57:31.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\Program.cs",
+              "RelativeDocumentMoniker": "Stock\\Program.cs",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\Program.cs",
+              "RelativeToolTip": "Stock\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T16:28:30.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Elsaderp42024Context.cs",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\Data\\Elsaderp42024Context.cs",
+              "RelativeDocumentMoniker": "Stock\\Data\\Elsaderp42024Context.cs",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\Data\\Elsaderp42024Context.cs",
+              "RelativeToolTip": "Stock\\Data\\Elsaderp42024Context.cs",
+              "ViewState": "AQIAALMAAAAAAAAAAAAuwBkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-10T15:36:34.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Stock\\Stock\\appsettings.json",
+              "RelativeDocumentMoniker": "Stock\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Stock\\Stock\\appsettings.json",
+              "RelativeToolTip": "Stock\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAACNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-07-10T13:01:41.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

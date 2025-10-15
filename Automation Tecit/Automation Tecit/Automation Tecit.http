@@ -1,0 +1,6 @@
+@Automation_Tecit_HostAddress = http://localhost:5150
+
+GET {{Automation_Tecit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\TestRestAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|d:\\vis\\testrestapi\\testrestapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|solutionrelative:testrestapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|d:\\vis\\testrestapi\\testrestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|solutionrelative:testrestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|d:\\vis\\testrestapi\\testrestapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|solutionrelative:testrestapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|d:\\vis\\testrestapi\\testrestapi\\migrations\\20240618131800_setcategorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{590BB6B2-FED7-47F5-AC86-A02807E57492}|TestRestAPI\\TestRestAPI.csproj|solutionrelative:testrestapi\\migrations\\20240618131800_setcategorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TestRestAPI\\Program.cs",
+              "ToolTip": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Program.cs",
+              "RelativeToolTip": "TestRestAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-18T13:08:59.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\TestRestAPI\\TestRestAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TestRestAPI\\appsettings.json",
+              "ToolTip": "D:\\VIS\\TestRestAPI\\TestRestAPI\\appsettings.json",
+              "RelativeToolTip": "TestRestAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-18T12:37:40.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20240618131800_setCategoryTable.cs",
+              "DocumentMoniker": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Migrations\\20240618131800_setCategoryTable.cs",
+              "RelativeDocumentMoniker": "TestRestAPI\\Migrations\\20240618131800_setCategoryTable.cs",
+              "ToolTip": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Migrations\\20240618131800_setCategoryTable.cs",
+              "RelativeToolTip": "TestRestAPI\\Migrations\\20240618131800_setCategoryTable.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-18T13:18:00.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "TestRestAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\VIS\\TestRestAPI\\TestRestAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "TestRestAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAkwDoAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-18T13:34:23.789Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

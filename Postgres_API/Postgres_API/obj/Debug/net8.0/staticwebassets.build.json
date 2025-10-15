@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "HjMsMDinUgvjiiotO82OlZBL1lE5vlfCcVzkOUEVFCk=",
+  "Source": "Postgres_API",
+  "BasePath": "_content/Postgres_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

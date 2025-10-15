@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Clinics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|d:\\vis\\clinics\\clinic_blazor\\services\\doctorstblservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|solutionrelative:clinic_blazor\\services\\doctorstblservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|d:\\vis\\clinics\\clinic_blazor\\clinic_blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|solutionrelative:clinic_blazor\\clinic_blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|d:\\vis\\clinics\\clinic_blazor\\components\\pages\\doctor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB3A18D3-8464-49BB-85E4-060E5024AAEE}|Clinic_Blazor\\Clinic_Blazor.csproj|solutionrelative:clinic_blazor\\components\\pages\\doctor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Clinic_Blazor.csproj",
+              "DocumentMoniker": "D:\\VIS\\Clinics\\Clinic_Blazor\\Clinic_Blazor.csproj",
+              "RelativeDocumentMoniker": "Clinic_Blazor\\Clinic_Blazor.csproj",
+              "ToolTip": "D:\\VIS\\Clinics\\Clinic_Blazor\\Clinic_Blazor.csproj",
+              "RelativeToolTip": "Clinic_Blazor\\Clinic_Blazor.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-23T13:27:09.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoctorsTBLServices.cs",
+              "DocumentMoniker": "D:\\VIS\\Clinics\\Clinic_Blazor\\Services\\DoctorsTBLServices.cs",
+              "RelativeDocumentMoniker": "Clinic_Blazor\\Services\\DoctorsTBLServices.cs",
+              "ToolTip": "D:\\VIS\\Clinics\\Clinic_Blazor\\Services\\DoctorsTBLServices.cs",
+              "RelativeToolTip": "Clinic_Blazor\\Services\\DoctorsTBLServices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T17:01:58.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctor.razor",
+              "DocumentMoniker": "D:\\VIS\\Clinics\\Clinic_Blazor\\Components\\Pages\\Doctor.razor",
+              "RelativeDocumentMoniker": "Clinic_Blazor\\Components\\Pages\\Doctor.razor",
+              "ToolTip": "D:\\VIS\\Clinics\\Clinic_Blazor\\Components\\Pages\\Doctor.razor",
+              "RelativeToolTip": "Clinic_Blazor\\Components\\Pages\\Doctor.razor",
+              "ViewState": "AQIAAAQAAAAAAAAAAADgvxcAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-21T17:40:30.19Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

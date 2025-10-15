@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Gamer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|d:\\vis\\gamer\\gamer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|solutionrelative:gamer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|d:\\vis\\gamer\\gamer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|solutionrelative:gamer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|d:\\vis\\gamer\\gamer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|solutionrelative:gamer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|d:\\vis\\gamer\\gamer\\models\\gamername.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|solutionrelative:gamer\\models\\gamername.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|d:\\vis\\gamer\\gamer\\gamer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04F5CA8D-C805-4F42-A1E8-7C32761A90EE}|Gamer\\Gamer.csproj|solutionrelative:gamer\\gamer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GamerName.cs",
+              "DocumentMoniker": "D:\\VIS\\Gamer\\Gamer\\Models\\GamerName.cs",
+              "RelativeDocumentMoniker": "Gamer\\Models\\GamerName.cs",
+              "ToolTip": "D:\\VIS\\Gamer\\Gamer\\Models\\GamerName.cs",
+              "RelativeToolTip": "Gamer\\Models\\GamerName.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:40:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Gamer.csproj",
+              "DocumentMoniker": "D:\\VIS\\Gamer\\Gamer\\Gamer.csproj",
+              "RelativeDocumentMoniker": "Gamer\\Gamer.csproj",
+              "ToolTip": "D:\\VIS\\Gamer\\Gamer\\Gamer.csproj",
+              "RelativeToolTip": "Gamer\\Gamer.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-20T15:39:43.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Gamer\\Gamer\\Program.cs",
+              "RelativeDocumentMoniker": "Gamer\\Program.cs",
+              "ToolTip": "D:\\VIS\\Gamer\\Gamer\\Program.cs",
+              "RelativeToolTip": "Gamer\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:37:12.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Gamer\\Gamer\\appsettings.json",
+              "RelativeDocumentMoniker": "Gamer\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Gamer\\Gamer\\appsettings.json",
+              "RelativeToolTip": "Gamer\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-20T15:34:03.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\Gamer\\Gamer\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Gamer\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\VIS\\Gamer\\Gamer\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Gamer\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:32:37.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

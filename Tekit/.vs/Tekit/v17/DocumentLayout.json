@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Tekit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|d:\\vis\\tekit\\tekit\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|solutionrelative:tekit\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|d:\\vis\\tekit\\tekit\\data\\tekitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|solutionrelative:tekit\\data\\tekitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|d:\\vis\\tekit\\tekit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|solutionrelative:tekit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|d:\\vis\\tekit\\tekit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7EBA57EF-59C8-49F7-925B-1D667A3130F8}|Tekit\\Tekit.csproj|solutionrelative:tekit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Tekit\\Tekit\\Program.cs",
+              "RelativeDocumentMoniker": "Tekit\\Program.cs",
+              "ToolTip": "D:\\VIS\\Tekit\\Tekit\\Program.cs",
+              "RelativeToolTip": "Tekit\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:50:19.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Tekit\\Tekit\\appsettings.json",
+              "RelativeDocumentMoniker": "Tekit\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Tekit\\Tekit\\appsettings.json",
+              "RelativeToolTip": "Tekit\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-07T16:43:36.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TekitDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\Tekit\\Tekit\\Data\\TekitDbContext.cs",
+              "RelativeDocumentMoniker": "Tekit\\Data\\TekitDbContext.cs",
+              "ToolTip": "D:\\VIS\\Tekit\\Tekit\\Data\\TekitDbContext.cs",
+              "RelativeToolTip": "Tekit\\Data\\TekitDbContext.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:39:08.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "D:\\VIS\\Tekit\\Tekit\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Tekit\\Models\\Equipment.cs",
+              "ToolTip": "D:\\VIS\\Tekit\\Tekit\\Models\\Equipment.cs",
+              "RelativeToolTip": "Tekit\\Models\\Equipment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:37:04.032Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

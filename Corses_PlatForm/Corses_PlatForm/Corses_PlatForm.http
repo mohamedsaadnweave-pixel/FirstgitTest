@@ -1,0 +1,6 @@
+@Corses_PlatForm_HostAddress = http://localhost:5088
+
+GET {{Corses_PlatForm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,1268 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/3/2024 9:17:24 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-DT20NFH"
+  DTS:CreatorName="DESKTOP-DT20NFH\user"
+  DTS:DTSID="{C5CD0B82-78F3-4DE6-A9A5-28702785A17C}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="SyncingDataFromSrc"
+  DTS:PackageType="5"
+  DTS:VersionBuild="44"
+  DTS:VersionGUID="{DAA7FC00-B3AE-4BE9-9281-D19A4F4CC631}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Dest]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{EA85C95F-ACAD-41F5-B330-97DEC1FA8038}"
+      DTS:ObjectName="Dest">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-DT20NFH;Initial Catalog=Test;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Package-{EA85C95F-ACAD-41F5-B330-97DEC1FA8038}DESKTOP-DT20NFH.Test;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Source]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{5B4F6897-D0C2-4DB1-A116-144D4136B087}"
+      DTS:ObjectName="Source">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-DT20NFH;Initial Catalog=Clinics;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Package-{5B4F6897-D0C2-4DB1-A116-144D4136B087}DESKTOP-DT20NFH.Clinics;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{496F5957-0DEB-4C55-B4F2-65DDE90A9108}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="MaxLastUpdated_Doctor">
+      <DTS:VariableValue
+        DTS:DataType="7">12/4/2024 7:10:00 PM</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{7A85986B-DD59-4064-A7E7-8344ED1F055C}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="RecordsInsterted_Doctors">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Doctors_TBL"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{73D377FB-6045-43A6-A4C0-17D42726A94F}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Doctors_TBL">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Doctors_TBL\Get the max lastModifieddate fromm dest"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Execute SQL Task"
+          DTS:DTSID="{BD0E599D-2670-4C50-98B0-CC90E8ADFC4A}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Get the max lastModifieddate fromm dest"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{EA85C95F-ACAD-41F5-B330-97DEC1FA8038}"
+              SQLTask:SqlStatementSource="select max(LastUpdatedValue) from config_table where&#xA;TableName='[dbo].[Doctors_TBL]'"
+              SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+              <SQLTask:ResultBinding
+                SQLTask:ResultName="0"
+                SQLTask:DtsVariableName="User::MaxLastUpdated_Doctor" />
+            </SQLTask:SqlTaskData>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Doctors_TBL\Get the new or Modified Data"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Data Flow Task"
+          DTS:DTSID="{71BDDE29-F580-488E-BE61-305900B078DC}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Get the new or Modified Data"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="DEST_DOCTORs"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[dbo].[Doctors_TBL]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">true</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Connections[OleDbConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Dest]"
+                      connectionManagerRefId="Package.ConnectionManagers[Dest]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dor_ID]"
+                          cachedDataType="i4"
+                          cachedName="Dor_ID"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dor_Name]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Dor_Name"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Name]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Name]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dor_Specialization]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="Dor_Specialization"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Specialization]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Specialization]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dor_ContactInfo]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="Dor_ContactInfo"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ContactInfo]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ContactInfo]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dor_Address]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="Dor_Address"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Address]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Address]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[Dep_ID]"
+                          cachedDataType="i4"
+                          cachedName="Dep_ID"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dep_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dep_ID]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].Columns[LatestModifiedDate]"
+                          cachedDataType="dbTimeStamp"
+                          cachedName="LatestModifiedDate"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[LatestModifiedDate]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[LatestModifiedDate]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ID]"
+                          dataType="i4"
+                          name="Dor_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Name]"
+                          dataType="wstr"
+                          length="50"
+                          name="Dor_Name" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Specialization]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Specialization" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ContactInfo]"
+                          dataType="wstr"
+                          length="20"
+                          name="Dor_ContactInfo" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Address]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Address" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[Dep_ID]"
+                          dataType="i4"
+                          name="Dep_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input].ExternalColumns[LatestModifiedDate]"
+                          dataType="dbTimeStamp"
+                          name="LatestModifiedDate" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="Dup_Data_Doc"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[Dup_Data_Doc]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Connections[OleDbConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Dest]"
+                      connectionManagerRefId="Package.ConnectionManagers[Dest]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dor_ID]"
+                          cachedDataType="i4"
+                          cachedName="Dor_ID"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dor_Name]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Dor_Name"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Name]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Name]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dor_Specialization]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="Dor_Specialization"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Specialization]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Specialization]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dor_ContactInfo]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="Dor_ContactInfo"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ContactInfo]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ContactInfo]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dor_Address]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="Dor_Address"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Address]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Address]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[Dep_ID]"
+                          cachedDataType="i4"
+                          cachedName="Dep_ID"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dep_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dep_ID]" />
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].Columns[LatestModifiedDate]"
+                          cachedDataType="dbTimeStamp"
+                          cachedName="LatestModifiedDate"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[LatestModifiedDate]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[LatestModifiedDate]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ID]"
+                          dataType="i4"
+                          name="Dor_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Name]"
+                          dataType="wstr"
+                          length="50"
+                          name="Dor_Name" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Specialization]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Specialization" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_ContactInfo]"
+                          dataType="wstr"
+                          length="20"
+                          name="Dor_ContactInfo" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dor_Address]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Address" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[Dep_ID]"
+                          dataType="i4"
+                          name="Dep_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input].ExternalColumns[LatestModifiedDate]"
+                          dataType="dbTimeStamp"
+                          name="LatestModifiedDate" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup"
+                  componentClassID="Microsoft.Lookup"
+                  contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+                  description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+                  name="Lookup"
+                  usesDispositions="true"
+                  version="6">
+                  <properties>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the SQL statement that generates the lookup table."
+                      expressionType="Notify"
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT  [Dor_ID]   FROM [dbo].[Doctors_TBL]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                      expressionType="Notify"
+                      name="SqlCommandParam"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (SELECT  [Dor_ID]   FROM [dbo].[Doctors_TBL]) [refTable]
+where [refTable].[Dor_ID] = ?</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the type of connection used to access the reference dataset."
+                      name="ConnectionType"
+                      typeConverter="LookupConnectionType">0</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the cache type of the lookup table."
+                      name="CacheType"
+                      typeConverter="CacheType">0</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                      name="NoMatchBehavior"
+                      typeConverter="LookupNoMatchBehavior">1</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                      name="NoMatchCachePercentage">0</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                      name="MaxMemoryUsage">25</property>
+                    <property
+                      dataType="System.Int64"
+                      description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                      name="MaxMemoryUsage64">25</property>
+                    <property
+                      dataType="System.String"
+                      description="Indicates whether to reference metadata in an XML format."
+                      name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="Dor_ID" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                      name="ParameterMap">#{Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]};</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                      name="TreatDuplicateKeysAsError">false</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Connections[OleDbConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Dest]"
+                      connectionManagerRefId="Package.ConnectionManagers[Dest]"
+                      description="Connection manager used to access lookup data."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input]"
+                      name="Lookup Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input].Columns[Dor_ID]"
+                          cachedDataType="i4"
+                          cachedName="Dor_ID"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]">
+                          <properties>
+                            <property
+                              dataType="System.String"
+                              description="Specifies the column in the reference table that a column joins."
+                              name="JoinToReferenceColumn">Dor_ID</property>
+                            <property
+                              dataType="System.Null"
+                              description="Specifies the column in the reference table from which a column is copied."
+                              name="CopyFromReferenceColumn" />
+                          </properties>
+                        </inputColumn>
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Match Output]"
+                      errorOrTruncationOperation="Lookup"
+                      exclusionGroup="1"
+                      name="Lookup Match Output"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input]">
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup No Match Output]"
+                      description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                      exclusionGroup="1"
+                      name="Lookup No Match Output"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input]">
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Lookup Error Output"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+                  description="OLE DB Source"
+                  name="OLE DB Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset"></property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT    *  FROM [dbo].[Doctors_TBL] where LatestModifiedDate&gt;?</property>
+                    <property
+                      dataType="System.String"
+                      description="The variable that contains the SQL command to be executed."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">2</property>
+                    <property
+                      dataType="System.String"
+                      description="The mappings between the parameters in the SQL command and variables."
+                      name="ParameterMapping">"Parameter0:Input",{496F5957-0DEB-4C55-B4F2-65DDE90A9108};</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Connections[OleDbConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Source]"
+                      connectionManagerRefId="Package.ConnectionManagers[Source]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output]"
+                      name="OLE DB Source Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]"
+                          dataType="i4"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ID]"
+                          name="Dor_ID"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Name]"
+                          length="50"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Name]"
+                          name="Dor_Name"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Specialization]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Specialization]"
+                          length="100"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Specialization]"
+                          name="Dor_Specialization"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ContactInfo]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_ContactInfo]"
+                          length="20"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_ContactInfo]"
+                          name="Dor_ContactInfo"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Address]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Address]"
+                          length="100"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dor_Address]"
+                          name="Dor_Address"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dep_ID]"
+                          dataType="i4"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dep_ID]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[Dep_ID]"
+                          name="Dep_ID"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[LatestModifiedDate]"
+                          dataType="dbTimeStamp"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[LatestModifiedDate]"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].Columns[LatestModifiedDate]"
+                          name="LatestModifiedDate"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_ID]"
+                          dataType="i4"
+                          name="Dor_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Name]"
+                          dataType="wstr"
+                          length="50"
+                          name="Dor_Name" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Specialization]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Specialization" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_ContactInfo]"
+                          dataType="wstr"
+                          length="20"
+                          name="Dor_ContactInfo" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dor_Address]"
+                          dataType="wstr"
+                          length="100"
+                          name="Dor_Address" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Dep_ID]"
+                          dataType="i4"
+                          name="Dep_ID" />
+                        <externalMetadataColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[LatestModifiedDate]"
+                          dataType="dbTimeStamp"
+                          name="LatestModifiedDate" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output]"
+                      isErrorOut="true"
+                      name="OLE DB Source Error Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_ID]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_ID]"
+                          name="Dor_ID" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Name]"
+                          dataType="wstr"
+                          length="50"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Name]"
+                          name="Dor_Name" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Specialization]"
+                          dataType="wstr"
+                          length="100"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Specialization]"
+                          name="Dor_Specialization" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_ContactInfo]"
+                          dataType="wstr"
+                          length="20"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_ContactInfo]"
+                          name="Dor_ContactInfo" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Address]"
+                          dataType="wstr"
+                          length="100"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dor_Address]"
+                          name="Dor_Address" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dep_ID]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Dep_ID]"
+                          name="Dep_ID" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[LatestModifiedDate]"
+                          dataType="dbTimeStamp"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[LatestModifiedDate]"
+                          name="LatestModifiedDate" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Doctors_TBL\Get the new or Modified Data\Row Count"
+                  componentClassID="Microsoft.RowCount"
+                  contactInfo="Row Count;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+                  description="Counts rows as they pass through a data flow. For example, use the number of rows processed to determine whether or not to perform cleanup operations, or update text in an e-mail message to communicate processing status."
+                  name="Row Count">
+                  <properties>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable to hold the row count."
+                      name="VariableName">User::RecordsInsterted_Doctors</property>
+                  </properties>
+                  <inputs>
+                    <input
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Row Count.Inputs[Row Count Input 1]"
+                      hasSideEffects="true"
+                      name="Row Count Input 1">
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Doctors_TBL\Get the new or Modified Data\Row Count.Outputs[Row Count Output 1]"
+                      name="Row Count Output 1"
+                      synchronousInputId="Package\Doctors_TBL\Get the new or Modified Data\Row Count.Inputs[Row Count Input 1]">
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Doctors_TBL\Get the new or Modified Data.Paths[Lookup Match Output]"
+                  endId="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc.Inputs[OLE DB Destination Input]"
+                  name="Lookup Match Output"
+                  startId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup Match Output]" />
+                <path
+                  refId="Package\Doctors_TBL\Get the new or Modified Data.Paths[Lookup No Match Output]"
+                  endId="Package\Doctors_TBL\Get the new or Modified Data\Row Count.Inputs[Row Count Input 1]"
+                  name="Lookup No Match Output"
+                  startId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Outputs[Lookup No Match Output]" />
+                <path
+                  refId="Package\Doctors_TBL\Get the new or Modified Data.Paths[OLE DB Source Output]"
+                  endId="Package\Doctors_TBL\Get the new or Modified Data\Lookup.Inputs[Lookup Input]"
+                  name="OLE DB Source Output"
+                  startId="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source.Outputs[OLE DB Source Output]" />
+                <path
+                  refId="Package\Doctors_TBL\Get the new or Modified Data.Paths[Row Count Output 1]"
+                  endId="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs.Inputs[OLE DB Destination Input]"
+                  name="Row Count Output 1"
+                  startId="Package\Doctors_TBL\Get the new or Modified Data\Row Count.Outputs[Row Count Output 1]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Doctors_TBL\UpdateData"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Execute SQL Task"
+          DTS:DTSID="{AAA5514A-2480-4DB0-BCD1-0EF8A8B7C64A}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="UpdateData"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{EA85C95F-ACAD-41F5-B330-97DEC1FA8038}"
+              SQLTask:SqlStatementSource="declare @updatedRecords int&#xA;UPDATE a&#xA;   SET a.[Dor_Name] = b.[Dor_Name]&#xA;      ,a.[Dor_Specialization] =b.[Dor_Specialization]&#xA;      ,a.[Dor_ContactInfo] = b.[Dor_ContactInfo]&#xA;      ,a.[Dor_Address] = b.[Dor_Address]&#xA;      ,a.[Dep_ID] = b.[Dep_ID]&#xA;      ,a.[LatestModifiedDate] = b.[LatestModifiedDate]&#xA;from  [dbo].[Doctors_TBL] a&#xA;inner join  [dbo].[Dup_Data_Doc] b on a.[Dor_ID]=b.[Dor_ID]&#xA;set @updatedRecords =(select @@ROWCOUNT)&#xA;&#xA;INSERT INTO [dbo].[audit_log] &#xA;SELECT 'SyncingDataFromSrc.dtsx' ,'[dbo].[Doctors_TBL]',?,@updatedRecords,GETDATE()&#xA;update [dbo].[config_table] &#xA;set [LastUpdatedValue] =(select MAX([LatestModifiedDate]) from [dbo].[Doctors_TBL])&#xA;where tablename ='[dbo].[Doctors_TBL]'&#xA;and (select count(*) from [dbo].[Doctors_TBL])&gt;0" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+              <SQLTask:ParameterBinding
+                SQLTask:ParameterName="0"
+                SQLTask:DtsVariableName="User::RecordsInsterted_Doctors"
+                SQLTask:ParameterDirection="Input"
+                SQLTask:DataType="3"
+                SQLTask:ParameterSize="-1" />
+            </SQLTask:SqlTaskData>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Doctors_TBL.PrecedenceConstraints[Constraint]"
+          DTS:CreationName=""
+          DTS:DTSID="{50FE48A4-B15E-4AF8-944C-ED125FEDC8DE}"
+          DTS:From="Package\Doctors_TBL\Get the max lastModifieddate fromm dest"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint"
+          DTS:To="Package\Doctors_TBL\Get the new or Modified Data" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Doctors_TBL.PrecedenceConstraints[Constraint 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{1F6F81A0-EC30-42B4-971A-73D738C9BBE2}"
+          DTS:From="Package\Doctors_TBL\Get the new or Modified Data"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 1"
+          DTS:To="Package\Doctors_TBL\UpdateData" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="280,42"
+          Id="Package\Doctors_TBL\Get the max lastModifieddate fromm dest"
+          TopLeft="22,23" />
+        <NodeLayout
+          Size="222,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data"
+          TopLeft="78,99" />
+        <EdgeLayout
+          Id="Package\Doctors_TBL.PrecedenceConstraints[Constraint]"
+          TopLeft="162,65">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="27,34"
+              Start="0,0"
+              End="27,26.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13"
+                    Point2="0,17"
+                    Point3="4,17" />
+                  <mssgle:LineSegment
+                    End="23,17" />
+                  <mssgle:CubicBezierSegment
+                    Point1="23,17"
+                    Point2="27,17"
+                    Point3="27,21" />
+                  <mssgle:LineSegment
+                    End="27,26.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="138,42"
+          Id="Package\Doctors_TBL\UpdateData"
+          TopLeft="100,194" />
+        <EdgeLayout
+          Id="Package\Doctors_TBL.PrecedenceConstraints[Constraint 1]"
+          TopLeft="189,141">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-20,53"
+              Start="0,0"
+              End="-20,45.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,22.5"
+                    Point2="0,26.5"
+                    Point3="-4,26.5" />
+                  <mssgle:LineSegment
+                    End="-16,26.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-16,26.5"
+                    Point2="-20,26.5"
+                    Point3="-20,30.5" />
+                  <mssgle:LineSegment
+                    End="-20,45.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="401,291"
+          Size="401,334"
+          Id="Package\Doctors_TBL"
+          TopLeft="168,169" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Doctors_TBL\Get the new or Modified Data">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="157,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source"
+          TopLeft="402,84" />
+        <NodeLayout
+          Size="115,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data\Lookup"
+          TopLeft="414,201" />
+        <EdgeLayout
+          Id="Package\Doctors_TBL\Get the new or Modified Data.Paths[OLE DB Source Output]"
+          TopLeft="480.5,126">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-9,75"
+              Start="0,0"
+              End="-9,67.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,33.5"
+                    Point2="0,37.5"
+                    Point3="-4,37.5" />
+                  <mssgle:LineSegment
+                    End="-5,37.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-5,37.5"
+                    Point2="-9,37.5"
+                    Point3="-9,41.5" />
+                  <mssgle:LineSegment
+                    End="-9,67.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="168,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs"
+          TopLeft="159,379" />
+        <NodeLayout
+          Size="154,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc"
+          TopLeft="666,383" />
+        <EdgeLayout
+          Id="Package\Doctors_TBL\Get the new or Modified Data.Paths[Lookup Match Output]"
+          TopLeft="489.333333333333,243">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="253.666666666667,140"
+              Start="0,0"
+              End="253.666666666667,132.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,53.1526586620926" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,53.1526586620926"
+                    Point2="0,57.1526586620926"
+                    Point3="4,57.1526586620926" />
+                  <mssgle:LineSegment
+                    End="249.666666666667,57.1526586620926" />
+                  <mssgle:CubicBezierSegment
+                    Point1="249.666666666667,57.1526586620926"
+                    Point2="253.666666666667,57.1526586620926"
+                    Point3="253.666666666667,61.1526586620926" />
+                  <mssgle:LineSegment
+                    End="253.666666666667,132.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="78.6419466145833,62.1526586620926,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="133,42"
+          Id="Package\Doctors_TBL\Get the new or Modified Data\Row Count"
+          TopLeft="238,285" />
+        <EdgeLayout
+          Id="Package\Doctors_TBL\Get the new or Modified Data.Paths[Lookup No Match Output]"
+          TopLeft="453.666666666667,243">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-149.166666666667,42"
+              Start="0,0"
+              End="-149.166666666667,34.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.1457975986278" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.1457975986278"
+                    Point2="0,17.1457975986278"
+                    Point3="-4,17.1457975986278" />
+                  <mssgle:LineSegment
+                    End="-145.166666666667,17.1457975986278" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-145.166666666667,17.1457975986278"
+                    Point2="-149.166666666667,17.1457975986278"
+                    Point3="-149.166666666667,21.1457975986278" />
+                  <mssgle:LineSegment
+                    End="-149.166666666667,34.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-130.389720052083,22.1457975986278,111.6127734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Doctors_TBL\Get the new or Modified Data.Paths[Row Count Output 1]"
+          TopLeft="304.5,327">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-61.5,52"
+              Start="0,0"
+              End="-61.5,44.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,22"
+                    Point2="0,26"
+                    Point3="-4,26" />
+                  <mssgle:LineSegment
+                    End="-57.5,26" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-57.5,26"
+                    Point2="-61.5,26"
+                    Point3="-61.5,30" />
+                  <mssgle:LineSegment
+                    End="-61.5,44.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Doctors_TBL\Get the new or Modified Data\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Doctors_TBL\Get the new or Modified Data\Lookup">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Doctors_TBL\Get the new or Modified Data\DEST_DOCTORs">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Doctors_TBL\Get the new or Modified Data\Dup_Data_Doc">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

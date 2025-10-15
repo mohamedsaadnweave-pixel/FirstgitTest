@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\SuperHeroAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|d:\\vis\\superheroapi\\superheroapi\\models\\superh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|solutionrelative:superheroapi\\models\\superh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|d:\\vis\\superheroapi\\superheroapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|solutionrelative:superheroapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|d:\\vis\\superheroapi\\superheroapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|solutionrelative:superheroapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|d:\\vis\\superheroapi\\superheroapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|solutionrelative:superheroapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|d:\\vis\\superheroapi\\superheroapi\\migrations\\20240620164202_supper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457979CB-885A-4DEC-82D5-BE3C24AD2D32}|SuperHeroAPI\\SuperHeroAPI.csproj|solutionrelative:superheroapi\\migrations\\20240620164202_supper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SuperHeroAPI\\appsettings.json",
+              "ToolTip": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\appsettings.json",
+              "RelativeToolTip": "SuperHeroAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-20T16:42:44.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20240620164202_Supper.cs",
+              "DocumentMoniker": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Migrations\\20240620164202_Supper.cs",
+              "RelativeDocumentMoniker": "SuperHeroAPI\\Migrations\\20240620164202_Supper.cs",
+              "ToolTip": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Migrations\\20240620164202_Supper.cs",
+              "RelativeToolTip": "SuperHeroAPI\\Migrations\\20240620164202_Supper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:42:02.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SuperH.cs",
+              "DocumentMoniker": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Models\\SuperH.cs",
+              "RelativeDocumentMoniker": "SuperHeroAPI\\Models\\SuperH.cs",
+              "ToolTip": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Models\\SuperH.cs",
+              "RelativeToolTip": "SuperHeroAPI\\Models\\SuperH.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:40:03.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SuperHeroAPI\\Program.cs",
+              "ToolTip": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Program.cs",
+              "RelativeToolTip": "SuperHeroAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:36:27.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Data\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "SuperHeroAPI\\Data\\AppDbcontext.cs",
+              "ToolTip": "D:\\VIS\\SuperHeroAPI\\SuperHeroAPI\\Data\\AppDbcontext.cs",
+              "RelativeToolTip": "SuperHeroAPI\\Data\\AppDbcontext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:34:01.039Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

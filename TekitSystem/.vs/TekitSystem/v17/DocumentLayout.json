@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\TekitSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TicketSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\controllers\\ticetssystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TicketSystem.csproj|solutionrelative:tekitsystem\\controllers\\ticetssystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\models\\ticet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\models\\ticet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\dto\\ticketcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\dto\\ticketcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\dto\\ticketupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\dto\\ticketupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|d:\\vis\\tekitsystem\\tekitsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{263BDB58-8D45-4C6E-8866-BD114165ECA5}|TekitSystem\\TekitSystem.csproj|solutionrelative:tekitsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TekitSystem\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TekitSystem\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-06T14:32:26.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "TekitSystem\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T13:53:30.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TicketUpdateDTO.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\DTO\\TicketUpdateDTO.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\DTO\\TicketUpdateDTO.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\DTO\\TicketUpdateDTO.cs",
+              "RelativeToolTip": "TekitSystem\\DTO\\TicketUpdateDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:07:06.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketCreateDto.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\DTO\\TicketCreateDto.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\DTO\\TicketCreateDto.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\DTO\\TicketCreateDto.cs",
+              "RelativeToolTip": "TekitSystem\\DTO\\TicketCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T18:03:22.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicetsSystemController.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Controllers\\TicetsSystemController.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\Controllers\\TicetsSystemController.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Controllers\\TicetsSystemController.cs",
+              "RelativeToolTip": "TekitSystem\\Controllers\\TicetsSystemController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAEIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:53:42.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "TekitSystem\\appsettings.json",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\appsettings.json",
+              "RelativeToolTip": "TekitSystem\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-15T16:40:21.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Program.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\Program.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Program.cs",
+              "RelativeToolTip": "TekitSystem\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:30:36.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TekitSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwAcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:08:18.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ticet.cs",
+              "DocumentMoniker": "D:\\VIS\\TekitSystem\\TekitSystem\\Models\\Ticet.cs",
+              "RelativeDocumentMoniker": "TekitSystem\\Models\\Ticet.cs",
+              "ToolTip": "D:\\VIS\\TekitSystem\\TekitSystem\\Models\\Ticet.cs",
+              "RelativeToolTip": "TekitSystem\\Models\\Ticet.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:35:41.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

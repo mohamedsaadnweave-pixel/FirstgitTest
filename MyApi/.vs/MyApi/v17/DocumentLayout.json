@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\MyApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B6C80A4-1715-4052-9B41-8B25E9507A9E}|MyApi\\MyApi.csproj|d:\\vis\\myapi\\myapi\\data\\myapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B6C80A4-1715-4052-9B41-8B25E9507A9E}|MyApi\\MyApi.csproj|solutionrelative:myapi\\data\\myapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7199292-4D88-49A0-AF30-4523981F199E}|MyBlazorApp\\MyBlazorApp.csproj|d:\\vis\\myapi\\myblazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7199292-4D88-49A0-AF30-4523981F199E}|MyBlazorApp\\MyBlazorApp.csproj|solutionrelative:myblazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B6C80A4-1715-4052-9B41-8B25E9507A9E}|MyApi\\MyApi.csproj|d:\\vis\\myapi\\myapi\\migrations\\20240724165751_itemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B6C80A4-1715-4052-9B41-8B25E9507A9E}|MyApi\\MyApi.csproj|solutionrelative:myapi\\migrations\\20240724165751_itemcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyApiDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\MyApi\\MyApi\\Data\\MyApiDbContext.cs",
+              "RelativeDocumentMoniker": "MyApi\\Data\\MyApiDbContext.cs",
+              "ToolTip": "D:\\VIS\\MyApi\\MyApi\\Data\\MyApiDbContext.cs",
+              "RelativeToolTip": "MyApi\\Data\\MyApiDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T11:56:25.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\MyApi\\MyBlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "MyBlazorApp\\Program.cs",
+              "ToolTip": "D:\\VIS\\MyApi\\MyBlazorApp\\Program.cs",
+              "RelativeToolTip": "MyBlazorApp\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T16:15:04.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20240724165751_itemcard.cs",
+              "DocumentMoniker": "D:\\VIS\\MyApi\\MyApi\\Migrations\\20240724165751_itemcard.cs",
+              "RelativeDocumentMoniker": "MyApi\\Migrations\\20240724165751_itemcard.cs",
+              "ToolTip": "D:\\VIS\\MyApi\\MyApi\\Migrations\\20240724165751_itemcard.cs",
+              "RelativeToolTip": "MyApi\\Migrations\\20240724165751_itemcard.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T16:57:51.443Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

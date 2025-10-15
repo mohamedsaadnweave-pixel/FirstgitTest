@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\Sharia Association\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\data\\shariadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\data\\shariadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\disbursed donation details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\disbursed donation details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\vertical donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\vertical donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\marital status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\marital status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\number of beneficiaries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\number of beneficiaries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\donate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\donate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\donors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\donors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\members\u0026employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\members\u0026employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|d:\\vis\\sharia association\\sharia association\\models\\charity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8560621D-316A-4B31-A0ED-442865C6E635}|Sharia Association\\Sharia Association.csproj|solutionrelative:sharia association\\models\\charity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Disbursed Donation Details.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Disbursed Donation Details.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Disbursed Donation Details.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Disbursed Donation Details.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Disbursed Donation Details.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:31:42.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vertical donation.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Vertical donation.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Vertical donation.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Vertical donation.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Vertical donation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:31:42.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Priority.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Priority.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Priority.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Priority.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Priority.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:31:40.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Marital status.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Marital status.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Marital status.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Marital status.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Marital status.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T16:59:57.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Number of beneficiaries.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Number of beneficiaries.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Number of beneficiaries.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Number of beneficiaries.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Number of beneficiaries.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T16:56:31.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Donate.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Donate.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Donate.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Donate.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Donate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T16:46:54.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Donors.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Donors.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Donors.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Donors.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Donors.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T16:42:36.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Members\u0026Employee.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Members\u0026Employee.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Members\u0026Employee.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Members\u0026Employee.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Members\u0026Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:50:23.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Charity.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Charity.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Models\\Charity.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Models\\Charity.cs",
+              "RelativeToolTip": "Sharia Association\\Models\\Charity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:34:28.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShariaDbContext.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Data\\ShariaDbContext.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Data\\ShariaDbContext.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Data\\ShariaDbContext.cs",
+              "RelativeToolTip": "Sharia Association\\Data\\ShariaDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:26:22.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\Program.cs",
+              "RelativeDocumentMoniker": "Sharia Association\\Program.cs",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\Program.cs",
+              "RelativeToolTip": "Sharia Association\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T15:23:51.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\Sharia Association\\Sharia Association\\appsettings.json",
+              "RelativeDocumentMoniker": "Sharia Association\\appsettings.json",
+              "ToolTip": "D:\\VIS\\Sharia Association\\Sharia Association\\appsettings.json",
+              "RelativeToolTip": "Sharia Association\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T15:12:42.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\TestCategory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\data\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\VIS\\TestCategory\\TestCategory\\Migrations\\20240620162704_catType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TestCategory\\Migrations\\20240620162704_catType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\migrations\\20240620151530_mymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\migrations\\20240620151530_mymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|d:\\vis\\testcategory\\testcategory\\data\\models\\categorytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F0F385-9211-43A6-9FCF-790BD83152BD}|TestCategory\\TestCategory.csproj|solutionrelative:testcategory\\data\\models\\categorytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20240620162704_catType.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Migrations\\20240620162704_catType.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Migrations\\20240620162704_catType.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Migrations\\20240620162704_catType.cs",
+              "RelativeToolTip": "TestCategory\\Migrations\\20240620162704_catType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:27:04.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryType.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Data\\Models\\CategoryType.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Data\\Models\\CategoryType.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Data\\Models\\CategoryType.cs",
+              "RelativeToolTip": "TestCategory\\Data\\Models\\CategoryType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:24:24.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20240620151530_Mymigration.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Migrations\\20240620151530_Mymigration.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Migrations\\20240620151530_Mymigration.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Migrations\\20240620151530_Mymigration.cs",
+              "RelativeToolTip": "TestCategory\\Migrations\\20240620151530_Mymigration.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:15:30.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Data\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Data\\Models\\Category.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Data\\Models\\Category.cs",
+              "RelativeToolTip": "TestCategory\\Data\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:13:45.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Program.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Program.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Program.cs",
+              "RelativeToolTip": "TestCategory\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:10:37.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\appsettings.json",
+              "RelativeDocumentMoniker": "TestCategory\\appsettings.json",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\appsettings.json",
+              "RelativeToolTip": "TestCategory\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAByAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-20T14:56:07.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "D:\\VIS\\TestCategory\\TestCategory\\Data\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "TestCategory\\Data\\AppDbcontext.cs",
+              "ToolTip": "D:\\VIS\\TestCategory\\TestCategory\\Data\\AppDbcontext.cs",
+              "RelativeToolTip": "TestCategory\\Data\\AppDbcontext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T14:52:47.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

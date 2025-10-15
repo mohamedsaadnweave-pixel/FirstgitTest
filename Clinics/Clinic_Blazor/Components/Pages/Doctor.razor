@@ -1,0 +1,33 @@
+﻿@page "/DoctorList"
+@using Clinics.Models
+@using Clinics.Data
+
+
+
+<div class="card">
+    <div class="card-title">
+        <h6>Doctors list</h6>
+    </div>
+    <div class="card-body">
+        <table>
+            <thead>
+                <tr>
+                    <td>Dor_id</td>
+                    <td>Dor_Name</td>
+                    <td>Dor_specialization</td>
+                </tr>
+            </thead>
+            <tbody>
+              @foreach(var item in DoctorsTbls )
+                {
+
+                
+                <td>Dor_Name</td>
+                <td>Dor_specialization</td>
+                    
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+

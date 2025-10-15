@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIS\\PokemonReviewApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|d:\\vis\\pokemonreviewapp\\pokemonreviewapp\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|solutionrelative:pokemonreviewapp\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|d:\\vis\\pokemonreviewapp\\pokemonreviewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|solutionrelative:pokemonreviewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|d:\\vis\\pokemonreviewapp\\pokemonreviewapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|solutionrelative:pokemonreviewapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|d:\\vis\\pokemonreviewapp\\pokemonreviewapp\\models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|solutionrelative:pokemonreviewapp\\models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|d:\\vis\\pokemonreviewapp\\pokemonreviewapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{08C4ABE2-3EA0-440C-B7F9-1612E3A5BD0E}|PokemonReviewApp\\PokemonReviewApp.csproj|solutionrelative:pokemonreviewapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Data\\DBContext.cs",
+              "RelativeDocumentMoniker": "PokemonReviewApp\\Data\\DBContext.cs",
+              "ToolTip": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Data\\DBContext.cs",
+              "RelativeToolTip": "PokemonReviewApp\\Data\\DBContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T18:06:37.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "PokemonReviewApp\\appsettings.Development.json",
+              "ToolTip": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\appsettings.Development.json",
+              "RelativeToolTip": "PokemonReviewApp\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-06-12T17:03:15.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Program.cs",
+              "RelativeDocumentMoniker": "PokemonReviewApp\\Program.cs",
+              "ToolTip": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Program.cs",
+              "RelativeToolTip": "PokemonReviewApp\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:00:31.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PokemonReviewApp\\Models\\Category.cs",
+              "ToolTip": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Models\\Category.cs",
+              "RelativeToolTip": "PokemonReviewApp\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T16:41:31.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Items.cs",
+              "DocumentMoniker": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Models\\Items.cs",
+              "RelativeDocumentMoniker": "PokemonReviewApp\\Models\\Items.cs",
+              "ToolTip": "D:\\VIS\\PokemonReviewApp\\PokemonReviewApp\\Models\\Items.cs",
+              "RelativeToolTip": "PokemonReviewApp\\Models\\Items.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T16:39:53.602Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
